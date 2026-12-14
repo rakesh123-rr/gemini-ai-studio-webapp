@@ -1,0 +1,6 @@
+{
+  "name": "SPARES OUT",
+  "description": "Precision-matched OEM and aftermarket spare parts marketplace for cars, bikes, and scooters with verified fitment checks and local shop pickup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

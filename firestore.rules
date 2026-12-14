@@ -1,0 +1,84 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Reusable hardened primitives
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(customerId) {
+      return isSignedIn() && request.auth.uid == customerId;
+    }
+
+    // Strict schema validation blueprint for CustomerProfile
+    function isValidCustomerProfile(data, customerId) {
+      return data.keys().hasAll(['uid', 'fullName', 'email', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'fullName', 'email', 'phone', 'preferredShopId', 'createdAt', 'updatedAt'])
+        && isValidId(data.uid)
+        && data.uid == request.auth.uid
+        && data.uid == customerId
+        && data.fullName is string
+        && data.fullName.size() >= 2
+        && data.fullName.size() <= 80
+        && data.email is string
+        && data.email.size() >= 5
+        && data.email.size() <= 254
+        && request.auth.token.email is string
+        && data.email == request.auth.token.email
+        && (!('phone' in data) || (data.phone is string && data.phone.size() <= 30))
+        && (!('preferredShopId' in data) || (data.preferredShopId is string && data.preferredShopId.size() <= 64 && data.preferredShopId.matches('^[a-zA-Z0-9_\\-]+$')))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    match /customers/{customerId} {
+      // Strictly owner-only single-document read; never allow listing all customers (PII isolation)
+      allow get: if isSignedIn() && isValidId(customerId) && isOwner(customerId);
+      allow list: if false;
+
+      // Verified owner can create their own profile with server timestamps
+      allow create: if isVerified()
+        && isValidId(customerId)
+        && isOwner(customerId)
+        && isValidCustomerProfile(incoming(), customerId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      // Action-based update: verified owner may only update mutable profile fields
+      allow update: if isVerified()
+        && isValidId(customerId)
+        && isOwner(customerId)
+        && isValidCustomerProfile(incoming(), customerId)
+        && incoming().uid == existing().uid
+        && incoming().email == existing().email
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['fullName', 'phone', 'preferredShopId', 'updatedAt']);
+
+      // Verified owner can delete their own profile document
+      allow delete: if isVerified() && isValidId(customerId) && isOwner(customerId);
+    }
+  }
+}

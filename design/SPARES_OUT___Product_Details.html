@@ -1,0 +1,524 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ceramic Brake Pad Set — SPARES OUT</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5c1ea6bddee42afd===../../design-systems/spares-out/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#0F1E36',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B2E4E',
+        'light-on-primary-container': '#E2E8F4',
+        'light-secondary': '#C2410C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F97316',
+        'light-on-secondary-container': '#0F1E36',
+        'light-tertiary': '#223149',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#F6F8FB',
+        'light-on-background': '#0F1E36',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F8FB',
+        'light-surface-container': '#EEF1F6',
+        'light-surface-container-high': '#E4E8F0',
+        'light-on-surface': '#0F1E36',
+        'light-surface-variant': '#E1E2EA',
+        'light-on-surface-variant': '#44474D',
+        'light-outline': '#646973',
+        'light-outline-variant': '#D4DAE4',
+        'light-inverse-surface': '#0F1E36',
+        'light-inverse-on-surface': '#F6F8FB',
+        'light-inverse-primary': '#B8C7E6',
+        'dark-primary': '#B8C7E6',
+        'dark-on-primary': '#0F1E36',
+        'dark-primary-container': '#1B2E4E',
+        'dark-on-primary-container': '#E2E8F4',
+        'dark-secondary': '#FFB690',
+        'dark-on-secondary': '#552100',
+        'dark-secondary-container': '#EC6A06',
+        'dark-on-secondary-container': '#2A2A2A',
+        'dark-tertiary': '#9DABCA',
+        'dark-on-tertiary': '#0F1E36',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#0B1526',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0F1E36',
+        'dark-surface-container-lowest': '#0B1526',
+        'dark-surface-container-low': '#152540',
+        'dark-surface-container': '#1B2E4E',
+        'dark-surface-container-high': '#23385C',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#23385C',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#8E99AD',
+        'dark-outline-variant': '#2C4268',
+        'dark-inverse-surface': '#F1F5F9',
+        'dark-inverse-on-surface': '#0F1E36',
+        'dark-inverse-primary': '#0F1E36',
+      },
+      borderRadius: {
+        'xs': '4px',
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Modern Responsive Dark Navy Navigation Bar (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-light-primary text-light-on-primary border-b border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-8">
+        <a href="../spares-out-home/SparesOutHome.html" class="flex items-center gap-2.5 text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary-container rounded-xs shrink-0">
+          <span class="w-8 h-8 rounded-sm bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+          </span>
+          <span class="font-headline text-headline-md tracking-tight text-light-on-primary">SPARES OUT</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-7">
+          <a href="../spares-out-home/SparesOutHome.html" class="font-label text-label-lg text-light-on-primary-container hover:text-light-on-primary transition-colors duration-state-change">Home</a>
+          <a href="../spares-out-home/SparesOutHome.html#categories" class="font-label text-label-lg text-light-on-primary hover:text-light-secondary-container transition-colors duration-state-change">Categories</a>
+          <a href="#compatibility" class="font-label text-label-lg text-light-on-primary-container hover:text-light-on-primary transition-colors duration-state-change">About</a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-primary-container hover:text-light-on-primary transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5 shrink-0">
+          <a href="../spares-out-home/SparesOutHome.html#part-search" aria-label="Search spare parts" class="inline-flex items-center justify-center w-10 h-10 rounded-sm bg-light-primary-container text-light-on-primary border border-light-outline-variant/25 hover:border-light-secondary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+          </a>
+
+          <button type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Shopping cart" class="relative inline-flex items-center justify-center gap-2 px-3.5 h-10 rounded-sm bg-light-primary-container text-light-on-primary border border-light-outline-variant/25 hover:border-light-secondary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_cart</span>
+            <span class="font-label text-label-md hidden sm:inline">Cart</span>
+            <span id="cart-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono tabular-nums">
+              <span data-design-text-token="label-md" class="font-label text-label-md">0</span>
+            </span>
+          </button>
+
+          <button type="button" aria-label="Customer profile" class="inline-flex items-center justify-center gap-2 px-3 h-10 rounded-sm bg-light-primary-container text-light-on-primary border border-light-outline-variant/25 hover:border-light-secondary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+            <span class="font-label text-label-md hidden lg:inline">Account</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Breadcrumb & Back Link -->
+      <div class="max-w-7xl mx-auto px-page-margin pt-8 pb-4 flex flex-wrap items-center justify-between gap-4">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-body text-body-sm text-light-on-surface-variant">
+          <a href="../spares-out-home/SparesOutHome.html" class="hover:text-light-primary transition-colors duration-state-change">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../spares-out-home/SparesOutHome.html#categories" class="hover:text-light-primary transition-colors duration-state-change">Cars</a>
+          <span aria-hidden="true">/</span>
+          <span>Braking</span>
+          <span aria-hidden="true">/</span>
+          <span class="text-light-on-surface font-medium">Ceramic Brake Pad Set</span>
+        </nav>
+
+        <a href="../spares-out-home/SparesOutHome.html" class="inline-flex items-center gap-1.5 font-label text-label-md text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          <span>Back to Spare Parts</span>
+        </a>
+      </div>
+
+      <!-- Product Hero: Large Image + Core Purchase Details -->
+      <section aria-label="Product details" class="max-w-7xl mx-auto px-page-margin pb-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+          <!-- Left Column: Large Product Image Stage -->
+          <div class="lg:col-span-6 flex flex-col gap-4">
+            <div class="bg-light-surface border border-light-outline-variant rounded-lg p-8 flex flex-col gap-6">
+              <div class="flex items-center justify-between gap-3">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-surface-container text-light-primary font-label text-label-md border border-light-outline-variant">
+                  <span class="w-2 h-2 rounded-full bg-light-primary"></span>
+                  OEM Certified · ECE R90
+                </span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">SKU BRK-402</span>
+              </div>
+
+              <div class="flex items-center justify-center py-4">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrChmZoykenO-_OEJ9si0e6IcoTKqzFxMaig1s8NJTyy87UKoR_LwLYwNSGTNYLJ0YL1xblp4v2wmWoHGVy-KVOVKJGktSZJjFpzKTaAQw36Ck2Zt5Lt1ipR3Aua5dAokXfBbfXGaJyXgdUWf8sQo-Wk_IZVYyizh2V3t-ZaNaimDYF71ErRKt5jcEcijc_nQ40yN0BuudTg_09i_fKmhAbIB6TpTPsCd2MO6D5St415IQjfN9ExBxa12kw" alt="Ceramic Brake Pad Set — Front Axle OEM Replacement" class="w-full h-96 object-contain" data-stitch-original-src="abf41f324a918ffd===../../images/part_brake_pads.jpg">
+              </div>
+
+              <div class="pt-4 border-t border-light-outline-variant grid grid-cols-3 gap-4 text-center">
+                <div class="flex flex-col gap-0.5">
+                  <span class="font-label text-label-md text-light-on-surface">Position</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">Front Axle Set (4 Pads)</span>
+                </div>
+                <div class="flex flex-col gap-0.5 border-l border-light-outline-variant">
+                  <span class="font-label text-label-md text-light-on-surface">Compound</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">Copper-Free Ceramic</span>
+                </div>
+                <div class="flex flex-col gap-0.5 border-l border-light-outline-variant">
+                  <span class="font-label text-label-md text-light-on-surface">Hardware</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">Stainless Clips Included</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Title, Price, Stock, Description, Quantity & Purchase -->
+          <div class="lg:col-span-6 flex flex-col gap-6">
+            <div class="bg-light-surface border border-light-outline-variant rounded-lg p-8 flex flex-col gap-6">
+
+              <!-- Category & Rating -->
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <span class="font-label text-label-lg text-light-secondary">Cars · Braking System</span>
+                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant">
+                  <span class="font-mono text-mono-sm text-light-on-surface tabular-nums">4.9 ★</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">(318 verified reviews)</span>
+                </div>
+              </div>
+
+              <!-- Product Name -->
+              <div class="flex flex-col gap-2">
+                <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface text-balance">
+                  Ceramic Brake Pad Set
+                </h1>
+                <p class="font-body text-body-md text-light-on-surface-variant">
+                  Precision-molded low-dust OEM replacement pads with multi-layer noise-damping shims.
+                </p>
+              </div>
+
+              <!-- Price & Stock Availability -->
+              <div class="py-4 border-y border-light-outline-variant flex flex-wrap items-center justify-between gap-4">
+                <div class="flex items-center gap-3">
+                  <span id="unit-price" class="font-headline text-headline-lg text-light-on-surface tabular-nums">$84.00</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">per axle set</span>
+                </div>
+
+                <div class="flex flex-col items-end gap-1">
+                  <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-surface-container text-light-primary font-label text-label-md border border-light-outline-variant">
+                    <span class="w-2 h-2 rounded-full bg-light-primary"></span>
+                    In Stock · 14 units ready
+                  </span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant">Ships today · 45 min local pickup</span>
+                </div>
+              </div>
+
+              <!-- Product Description -->
+              <div class="flex flex-col gap-2">
+                <h2 class="font-title text-title-md text-light-on-surface">Product Description</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+                  Engineered for daily commuters and highway drivers seeking clean wheels and consistent pedal feel. The scorched ceramic friction surface eliminates break-in fade, reduces rotor wear, and operates quietly across wet and dry conditions up to 650 °F.
+                </p>
+              </div>
+
+              <!-- Quantity Selector + Action Buttons -->
+              <div class="flex flex-col gap-4 pt-2">
+                <div class="flex flex-wrap items-center justify-between gap-4">
+                  <div class="flex items-center gap-3">
+                    <span class="font-label text-label-lg text-light-on-surface">Quantity</span>
+                    <div class="inline-flex items-center border border-light-outline-variant rounded-sm bg-light-surface-container-low">
+                      <button type="button" id="qty-minus" aria-label="Decrease quantity" class="w-10 h-10 inline-flex items-center justify-center text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+                        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">remove</span>
+                      </button>
+                      <span id="qty-value" class="w-12 text-center font-mono text-mono-md text-light-on-surface tabular-nums">1</span>
+                      <button type="button" id="qty-plus" aria-label="Increase quantity" class="w-10 h-10 inline-flex items-center justify-center text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+                        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+                      </button>
+                    </div>
+                  </div>
+
+                  <span id="subtotal-label" class="font-body text-body-md text-light-on-surface-variant tabular-nums">
+                    Subtotal: <strong class="text-light-on-surface font-semibold">$84.00</strong>
+                  </span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <button type="button" id="buy-now-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="py-3.5 px-6 rounded-sm bg-light-secondary text-light-on-secondary font-label text-label-lg inline-flex items-center justify-center gap-2 hover:opacity-90 transition-opacity duration-state-change">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bolt</span>
+                    <span data-design-text-token="label-lg">Buy Now</span>
+                  </button>
+
+                  <button type="button" id="add-cart-btn" class="py-3.5 px-6 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg inline-flex items-center justify-center gap-2 hover:bg-light-primary-container transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add_shopping_cart</span>
+                    <span>Add to Cart</span>
+                  </button>
+                </div>
+
+                <div id="action-feedback" hidden role="status" class="px-4 py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md flex items-center justify-between gap-2">
+                  <span id="action-feedback-text">Added 1 item to your cart.</span>
+                  <span class="font-mono text-mono-sm text-light-secondary-container">SPARES OUT</span>
+                </div>
+              </div>
+
+              <!-- Fulfillment & Guarantee Highlights -->
+              <div class="pt-4 border-t border-light-outline-variant grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-[20px] text-light-secondary shrink-0" aria-hidden="true">verified</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span class="font-label text-label-md text-light-on-surface">100% Fitment</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant">Guaranteed OEM match</span>
+                  </div>
+                </div>
+                <div class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-[20px] text-light-secondary shrink-0" aria-hidden="true">storefront</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span class="font-label text-label-md text-light-on-surface">Local Pickup</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant">Apex Auto · 1.2 mi</span>
+                  </div>
+                </div>
+                <div class="flex items-start gap-2.5">
+                  <span class="material-symbols-outlined text-[20px] text-light-secondary shrink-0" aria-hidden="true">shield</span>
+                  <div class="flex flex-col gap-0.5">
+                    <span class="font-label text-label-md text-light-on-surface">2-Year Warranty</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant">24,000-mile coverage</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Vehicle Compatibility Section -->
+      <section id="compatibility" class="bg-light-surface border-t border-b border-light-outline-variant py-16">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <h2 class="font-headline text-headline-lg text-light-on-surface">Vehicle Compatibility</h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant">Verified direct-fit applications for SKU BRK-402. Select your vehicle to confirm fitment.</p>
+            </div>
+
+            <div class="flex items-center gap-2.5">
+              <label for="fitment-check" class="sr-only">Check your vehicle compatibility</label>
+              <select id="fitment-check" class="px-3.5 py-2.5 rounded-sm bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-secondary focus:ring-1 focus:ring-light-secondary focus:outline-none">
+                <option value="all">All Compatible Models (4)</option>
+                <option value="Honda Civic">Honda Civic (2022–2026)</option>
+                <option value="Toyota Corolla">Toyota Corolla (2020–2026)</option>
+                <option value="Honda Accord">Honda Accord (2021–2026)</option>
+                <option value="Mazda 3">Mazda 3 (2021–2025)</option>
+              </select>
+              <span id="fitment-badge" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-sm bg-light-surface-container text-light-primary border border-light-outline-variant font-label text-label-md shrink-0">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">check_circle</span>
+                <span>Direct Fit</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="border border-light-outline-variant rounded-lg overflow-hidden bg-light-surface">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-light-surface-container-low border-b border-light-outline-variant">
+                  <th class="py-3.5 px-5 font-label text-label-md text-light-on-surface-variant">Make &amp; Model</th>
+                  <th class="py-3.5 px-5 font-label text-label-md text-light-on-surface-variant">Model Years</th>
+                  <th class="py-3.5 px-5 font-label text-label-md text-light-on-surface-variant">Engine / Trim</th>
+                  <th class="py-3.5 px-5 font-label text-label-md text-light-on-surface-variant">Position</th>
+                  <th class="py-3.5 px-5 font-label text-label-md text-light-on-surface-variant text-right">Fitment Status</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr class="fitment-row hover:bg-light-surface-container-low transition-colors duration-state-change" data-model="Honda Civic">
+                  <td class="py-4 px-5 font-title text-title-md text-light-on-surface">Honda Civic</td>
+                  <td class="py-4 px-5 font-mono text-mono-sm text-light-on-surface-variant tabular-nums">2022 – 2026</td>
+                  <td class="py-4 px-5 font-body text-body-md text-light-on-surface-variant">1.5L Turbo / 2.0L Touring</td>
+                  <td class="py-4 px-5 font-body text-body-md text-light-on-surface-variant">Front Axle</td>
+                  <td class="py-4 px-5 text-right">
+                    <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface-container text-light-primary font-label text-label-md">Verified OEM Fit</span>
+                  </td>
+                </tr>
+                <tr class="fitment-row hover:bg-light-surface-container-low transition-colors duration-state-change" data-model="Toyota Corolla">
+                  <td class="py-4 px-5 font-title text-title-md text-light-on-surface">Toyota Corolla</td>
+                  <td class="py-4 px-5 font-mono text-mono-sm text-light-on-surface-variant tabular-nums">2020 – 2026</td>
+                  <td class="py-4 px-5 font-body text-body-md text-light-on-surface-variant">1.8L Hybrid / 2.0L SE</td>
+                  <td class="py-4 px-5 font-body text-body-md text-light-on-surface-variant">Front Axle</td>
+                  <td class="py-4 px-5 text-right">
+                    <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface-container text-light-primary font-label text-label-md">Verified OEM Fit</span>
+                  </td>
+                </tr>
+                <tr class="fitment-row hover:bg-light-surface-container-low transition-colors duration-state-change" data-model="Honda Accord">
+                  <td class="py-4 px-5 font-title text-title-md text-light-on-surface">Honda Accord</td>
+                  <td class="py-4 px-5 font-mono text-mono-sm text-light-on-surface-variant tabular-nums">2021 – 2026</td>
+                  <td class="py-4 px-5 font-body text-body-md text-light-on-surface-variant">1.5L Turbo EX / Sport</td>
+                  <td class="py-4 px-5 font-body text-body-md text-light-on-surface-variant">Front Axle</td>
+                  <td class="py-4 px-5 text-right">
+                    <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface-container text-light-primary font-label text-label-md">Verified OEM Fit</span>
+                  </td>
+                </tr>
+                <tr class="fitment-row hover:bg-light-surface-container-low transition-colors duration-state-change" data-model="Mazda 3">
+                  <td class="py-4 px-5 font-title text-title-md text-light-on-surface">Mazda 3</td>
+                  <td class="py-4 px-5 font-mono text-mono-sm text-light-on-surface-variant tabular-nums">2021 – 2025</td>
+                  <td class="py-4 px-5 font-body text-body-md text-light-on-surface-variant">2.5L Skyactiv-G Sedan &amp; Hatch</td>
+                  <td class="py-4 px-5 font-body text-body-md text-light-on-surface-variant">Front Axle</td>
+                  <td class="py-4 px-5 text-right">
+                    <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface-container text-light-primary font-label text-label-md">Verified OEM Fit</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Dark Navy Footer (Shell Parity) -->
+    <footer id="contact" class="bg-light-primary text-light-on-primary">
+      <div class="max-w-7xl mx-auto px-page-margin py-10 grid grid-cols-1 md:grid-cols-12 gap-8 border-b border-light-primary-container">
+        <div class="md:col-span-5 flex flex-col gap-3">
+          <div class="flex items-center gap-2.5">
+            <span class="w-7 h-7 rounded-sm bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">settings</span>
+            </span>
+            <span class="font-headline text-title-lg text-light-on-primary">SPARES OUT</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-primary-container max-w-sm">
+            Modern automotive spare parts marketplace connecting car, bike, and scooter owners with verified OEM stockists.
+          </p>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-2">
+          <h3 class="font-title text-title-md text-light-on-primary">Contact</h3>
+          <span class="font-mono text-mono-sm text-light-on-primary-container">support@sparesout.com</span>
+          <span class="font-mono text-mono-sm text-light-on-primary-container tabular-nums">+1 (800) 555-0148</span>
+          <span class="font-body text-body-sm text-light-on-primary-container">742 Industrial Blvd, Suite 4, Oakland, CA</span>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-2">
+          <h3 class="font-title text-title-md text-light-on-primary">Social</h3>
+          <div class="flex flex-col gap-1.5">
+            <a href="#instagram" class="font-label text-label-md text-light-on-primary-container hover:text-light-secondary-container">Instagram</a>
+            <a href="#twitter" class="font-label text-label-md text-light-on-primary-container hover:text-light-secondary-container">X / Twitter</a>
+            <a href="#youtube" class="font-label text-label-md text-light-on-primary-container hover:text-light-secondary-container">YouTube</a>
+            <a href="#linkedin" class="font-label text-label-md text-light-on-primary-container hover:text-light-secondary-container">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+      <div class="max-w-7xl mx-auto px-page-margin py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-light-on-primary-container">
+        <span class="font-body text-body-sm">© 2026 SPARES OUT Inc. All rights reserved.</span>
+        <span class="font-mono text-mono-sm">OEM Fitment Verified</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      let qty = 1;
+      let cartCount = 0;
+      const unitPrice = 84;
+      const qtyValueEl = document.getElementById('qty-value');
+      const subtotalEl = document.getElementById('subtotal-label');
+      const cartCountEl = document.getElementById('cart-count').querySelector('span');
+      const feedbackEl = document.getElementById('action-feedback');
+      const feedbackTextEl = document.getElementById('action-feedback-text');
+      const fitmentSelect = document.getElementById('fitment-check');
+      const fitmentRows = document.querySelectorAll('.fitment-row');
+
+      function updateQtyDisplay() {
+        qtyValueEl.textContent = String(qty);
+        const total = (qty * unitPrice).toFixed(2);
+        subtotalEl.innerHTML = `Subtotal: <strong class="text-light-on-surface font-semibold">$${total}</strong>`;
+      }
+
+      document.getElementById('qty-minus').addEventListener('click', () => {
+        if (qty > 1) {
+          qty -= 1;
+          updateQtyDisplay();
+        }
+      });
+
+      document.getElementById('qty-plus').addEventListener('click', () => {
+        if (qty < 12) {
+          qty += 1;
+          updateQtyDisplay();
+        }
+      });
+
+      document.getElementById('add-cart-btn').addEventListener('click', () => {
+        cartCount += qty;
+        cartCountEl.textContent = String(cartCount);
+        feedbackTextEl.textContent = `Added ${qty} × Ceramic Brake Pad Set to your cart.`;
+        feedbackEl.hidden = false;
+      });
+
+      document.getElementById('buy-now-btn').addEventListener('click', () => {
+        const total = (qty * unitPrice).toFixed(2);
+        feedbackTextEl.textContent = `Proceeding to instant checkout for ${qty} × Ceramic Brake Pad Set ($${total}).`;
+        feedbackEl.hidden = false;
+      });
+
+      fitmentSelect.addEventListener('change', () => {
+        const selected = fitmentSelect.value;
+        fitmentRows.forEach((row) => {
+          row.hidden = selected !== 'all' && row.dataset.model !== selected;
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

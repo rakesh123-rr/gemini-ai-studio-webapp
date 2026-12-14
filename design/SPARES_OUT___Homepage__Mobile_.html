@@ -1,0 +1,536 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPARES OUT — Mobile Homepage</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5c1ea6bddee42afd===../../design-systems/spares-out/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#0F1E36',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B2E4E',
+        'light-on-primary-container': '#E2E8F4',
+        'light-secondary': '#C2410C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#F97316',
+        'light-on-secondary-container': '#0F1E36',
+        'light-tertiary': '#223149',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#F6F8FB',
+        'light-on-background': '#0F1E36',
+        'light-surface': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F8FB',
+        'light-surface-container': '#EEF1F6',
+        'light-surface-container-high': '#E4E8F0',
+        'light-on-surface': '#0F1E36',
+        'light-surface-variant': '#E1E2EA',
+        'light-on-surface-variant': '#44474D',
+        'light-outline': '#646973',
+        'light-outline-variant': '#D4DAE4',
+        'light-inverse-surface': '#0F1E36',
+        'light-inverse-on-surface': '#F6F8FB',
+        'light-inverse-primary': '#B8C7E6',
+        'dark-primary': '#B8C7E6',
+        'dark-on-primary': '#0F1E36',
+        'dark-primary-container': '#1B2E4E',
+        'dark-on-primary-container': '#E2E8F4',
+        'dark-secondary': '#FFB690',
+        'dark-on-secondary': '#552100',
+        'dark-secondary-container': '#EC6A06',
+        'dark-on-secondary-container': '#2A2A2A',
+        'dark-tertiary': '#9DABCA',
+        'dark-on-tertiary': '#0F1E36',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#0B1526',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#0F1E36',
+        'dark-surface-container-lowest': '#0B1526',
+        'dark-surface-container-low': '#152540',
+        'dark-surface-container': '#1B2E4E',
+        'dark-surface-container-high': '#23385C',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#23385C',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#8E99AD',
+        'dark-outline-variant': '#2C4268',
+        'dark-inverse-surface': '#F1F5F9',
+        'dark-inverse-on-surface': '#0F1E36',
+        'dark-inverse-primary': '#0F1E36',
+      },
+      borderRadius: {
+        'xs': '4px',
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Geist"', 'sans-serif'],
+        'body': ['"Geist"', 'sans-serif'],
+        'label': ['"Geist"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Modern Responsive Dark Navy Navigation Bar -->
+    <header class="sticky top-0 z-30 bg-light-primary text-light-on-primary border-b border-light-primary-container">
+      <div class="px-4 h-14 flex items-center justify-between gap-2">
+        <a href="#home" class="flex items-center gap-2 text-light-on-primary shrink-0">
+          <span class="w-7 h-7 rounded-sm bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">settings</span>
+          </span>
+          <span class="font-headline text-title-lg text-light-on-primary">SPARES OUT</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-5">
+          <a href="#home" class="font-label text-label-lg text-light-on-primary">Home</a>
+          <a href="#categories" class="font-label text-label-lg text-light-on-primary-container">Categories</a>
+          <a href="#about" class="font-label text-label-lg text-light-on-primary-container">About</a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-primary-container">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button id="nav-search-btn" type="button" aria-label="Search spare parts" class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-light-primary-container text-light-on-primary border border-light-outline-variant/25 hover:border-light-secondary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">search</span>
+          </button>
+
+          <button type="button" aria-label="Shopping cart" class="relative inline-flex items-center gap-1.5 px-2.5 h-9 rounded-sm bg-light-primary-container text-light-on-primary border border-light-outline-variant/25 hover:border-light-secondary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_cart</span>
+            <span id="mobile-cart-count" class="inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-md tabular-nums">0</span>
+          </button>
+
+          <button type="button" aria-label="Customer profile" class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-light-primary-container text-light-on-primary border border-light-outline-variant/25 hover:border-light-secondary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person</span>
+          </button>
+
+          <button id="menu-toggle" type="button" aria-label="Open menu" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-sm bg-light-primary-container text-light-on-primary border border-light-outline-variant/25">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Collapsible Mobile Nav -->
+      <nav id="mobile-nav" hidden aria-label="Mobile navigation" class="px-4 pb-3 pt-1 flex flex-col gap-1 border-t border-light-primary-container bg-light-primary md:hidden">
+        <a href="#home" class="py-2 font-label text-label-lg text-light-on-primary">Home</a>
+        <a href="#categories" class="py-2 font-label text-label-lg text-light-on-primary-container">Categories</a>
+        <a href="#about" class="py-2 font-label text-label-lg text-light-on-primary-container">About</a>
+        <a href="#contact" class="py-2 font-label text-label-lg text-light-on-primary-container">Contact</a>
+      </nav>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-9">
+
+      <!-- Mobile Hero -->
+      <section id="home" class="bg-light-primary text-light-on-primary px-4 py-8 flex flex-col gap-4">
+        <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-light-primary-container border border-light-outline-variant/25">
+          <span class="w-2 h-2 rounded-full bg-light-secondary-container"></span>
+          <span class="font-label text-label-md text-light-on-primary-container">OEM Parts · Same-Day Dispatch</span>
+        </div>
+
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-primary text-balance">
+          Find the Right Spare Parts for Your Vehicle
+        </h1>
+
+        <p class="font-body text-body-md text-light-on-primary-container text-pretty">
+          Precision-matched parts for cars, bikes, and scooters with instant local pickup.
+        </p>
+
+        <!-- Structured Vehicle Fitment & Search Card -->
+        <form id="mobile-search-form" class="bg-light-surface rounded-md p-3.5 flex flex-col gap-3 border border-light-outline-variant">
+          <div class="relative flex items-center border border-light-outline-variant rounded-sm bg-light-surface-container-low focus-within:border-light-secondary focus-within:ring-1 focus-within:ring-light-secondary">
+            <label for="mobile-search-input" class="sr-only">Search spare parts by name, vehicle, or SKU</label>
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">search</span>
+            <input id="mobile-search-input" type="search" placeholder="Part name, OEM number, or SKU..." class="w-full pl-9 pr-3 py-2.5 rounded-sm border-0 bg-transparent text-light-on-surface font-body text-body-md placeholder:text-light-outline focus:ring-0 focus:outline-none">
+          </div>
+
+          <div class="grid grid-cols-2 gap-2.5">
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md text-light-on-surface-variant">Vehicle Type</span>
+              <select id="m-filter-type" class="w-full px-2.5 py-2 rounded-sm bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-secondary focus:ring-1 focus:ring-light-secondary focus:outline-none">
+                <option value="all">All Vehicles</option>
+                <option value="Cars">Cars</option>
+                <option value="Bikes">Bikes</option>
+                <option value="Scooters">Scooters</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md text-light-on-surface-variant">Brand</span>
+              <select id="m-filter-brand" class="w-full px-2.5 py-2 rounded-sm bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-secondary focus:ring-1 focus:ring-light-secondary focus:outline-none">
+                <option value="all">All Brands</option>
+                <option value="Honda">Honda</option>
+                <option value="Toyota">Toyota</option>
+                <option value="Yamaha">Yamaha</option>
+                <option value="Vespa">Vespa</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md text-light-on-surface-variant">Model</span>
+              <select id="m-filter-model" class="w-full px-2.5 py-2 rounded-sm bg-light-surface border border-light-outline-variant text-light-on-surface font-body text-body-md focus:border-light-secondary focus:ring-1 focus:ring-light-secondary focus:outline-none">
+                <option value="all">All Models</option>
+                <option value="Civic">Civic</option>
+                <option value="Corolla">Corolla</option>
+                <option value="YZF-R3">YZF-R3</option>
+                <option value="Primavera 150">Primavera 150</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-1">
+              <span class="font-label text-label-md text-light-on-surface-variant">Year</span>
+              <select id="m-filter-year" class="w-full px-2.5 py-2 rounded-sm bg-light-surface border border-light-outline-variant text-light-on-surface font-mono text-mono-sm tabular-nums focus:border-light-secondary focus:ring-1 focus:ring-light-secondary focus:outline-none">
+                <option value="all">All Years</option>
+                <option value="2026">2026</option>
+                <option value="2025">2025</option>
+                <option value="2024">2024</option>
+                <option value="2023">2023</option>
+                <option value="2022">2022</option>
+              </select>
+            </label>
+          </div>
+
+          <button type="submit" class="w-full py-3 px-4 rounded-sm bg-light-secondary text-light-on-secondary font-label text-label-lg inline-flex items-center justify-center gap-2 hover:opacity-90 transition-opacity duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">search</span>
+            <span>Search Spare Parts</span>
+          </button>
+        </form>
+
+        <div class="grid grid-cols-3 gap-3 pt-4 border-t border-light-primary-container tabular-nums">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-primary">28,400+</span>
+            <span class="font-body text-body-sm text-light-on-primary-container">Verified SKUs</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-primary">100%</span>
+            <span class="font-body text-body-sm text-light-on-primary-container">Fitment</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-primary">45 min</span>
+            <span class="font-body text-body-sm text-light-on-primary-container">Local Pickup</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mobile Categories -->
+      <section id="categories" class="px-4 flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface">Shop by Category</h2>
+          <button type="button" data-mcat="all" class="m-cat-btn font-label text-label-md text-light-secondary">Show all</button>
+        </div>
+        <div class="grid grid-cols-3 gap-2.5">
+          <button type="button" data-mcat="Cars" class="m-cat-btn bg-light-surface border border-light-outline-variant rounded p-3 flex flex-col items-center gap-1.5 text-center hover:border-light-secondary transition-colors duration-state-change">
+            <span class="w-9 h-9 rounded-sm bg-light-secondary/10 flex items-center justify-center text-light-secondary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">directions_car</span>
+            </span>
+            <span class="font-title text-title-md text-light-on-surface">Cars</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">14.2k</span>
+          </button>
+          <button type="button" data-mcat="Bikes" class="m-cat-btn bg-light-surface border border-light-outline-variant rounded p-3 flex flex-col items-center gap-1.5 text-center hover:border-light-secondary transition-colors duration-state-change">
+            <span class="w-9 h-9 rounded-sm bg-light-secondary/10 flex items-center justify-center text-light-secondary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">two_wheeler</span>
+            </span>
+            <span class="font-title text-title-md text-light-on-surface">Bikes</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">8.9k</span>
+          </button>
+          <button type="button" data-mcat="Scooters" class="m-cat-btn bg-light-surface border border-light-outline-variant rounded p-3 flex flex-col items-center gap-1.5 text-center hover:border-light-secondary transition-colors duration-state-change">
+            <span class="w-9 h-9 rounded-sm bg-light-secondary/10 flex items-center justify-center text-light-secondary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">electric_moped</span>
+            </span>
+            <span class="font-title text-title-md text-light-on-surface">Scooters</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">5.3k</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Mobile Featured Products (Compact Horizontal Cards) -->
+      <section id="featured" class="px-4 flex flex-col gap-3.5">
+        <div class="flex items-center justify-between gap-2">
+          <h2 class="font-headline text-headline-lg-mobile text-light-on-surface">Featured Parts</h2>
+          <span id="m-filter-status" class="font-label text-label-md text-light-on-surface-variant">All vehicles</span>
+        </div>
+
+        <div class="flex flex-col gap-3.5">
+          <!-- Product 1 -->
+          <article data-mvehicle="Cars" class="m-product-card bg-light-surface border border-light-outline-variant rounded p-3.5 flex flex-col gap-3">
+            <div class="flex items-start gap-3.5">
+              <div class="w-24 h-24 rounded-xs border border-light-outline-variant bg-light-surface p-1.5 shrink-0 flex items-center justify-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrChmZoykenO-_OEJ9si0e6IcoTKqzFxMaig1s8NJTyy87UKoR_LwLYwNSGTNYLJ0YL1xblp4v2wmWoHGVy-KVOVKJGktSZJjFpzKTaAQw36Ck2Zt5Lt1ipR3Aua5dAokXfBbfXGaJyXgdUWf8sQo-Wk_IZVYyizh2V3t-ZaNaimDYF71ErRKt5jcEcijc_nQ40yN0BuudTg_09i_fKmhAbIB6TpTPsCd2MO6D5St415IQjfN9ExBxa12kw" alt="Ceramic Brake Pad Set" class="w-full h-full object-contain" data-stitch-original-src="abf41f324a918ffd===../../images/part_brake_pads.jpg">
+              </div>
+              <div class="flex-1 min-w-0 flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-md text-light-secondary">Cars · Braking</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface tabular-nums">4.9 ★</span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface">Ceramic Brake Pad Set</h3>
+                <div class="flex items-center justify-between gap-2 pt-0.5">
+                  <span class="font-headline text-headline-md text-light-on-surface tabular-nums">$84.00</span>
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-light-surface-container text-light-primary font-label text-label-md border border-light-outline-variant">In Stock</span>
+                </div>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-2.5 border-t border-light-outline-variant">
+              <button type="button" class="m-add-cart py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md inline-flex items-center justify-center gap-1.5">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add_shopping_cart</span>
+                <span>Add to Cart</span>
+              </button>
+              <button type="button" class="py-2 rounded-sm bg-light-secondary text-light-on-secondary font-label text-label-md">Buy Now</button>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article data-mvehicle="Bikes" class="m-product-card bg-light-surface border border-light-outline-variant rounded p-3.5 flex flex-col gap-3">
+            <div class="flex items-start gap-3.5">
+              <div class="w-24 h-24 rounded-xs border border-light-outline-variant bg-light-surface p-1.5 shrink-0 flex items-center justify-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB3KHc7Wu2xBwvX6KCJoXyjY8p76FtBNzXnVJU-oWe5YmcuYx0XV7vJsX7wwO96SZyvKchRwpmvVKzrauD_U8Timbow8qi36zEkm7T7iXasTfyscMwKaYnafJK2ngkM92fjTQnk7MxJAbdQhvtuazcfaLVmnsfEtOqdLzL8lwdyIBBHhrWzZJVzdO-YQpexRtienfXzjXa5HvQL7OE1owDnS1l1JDUozBLppG0KLii1CCPFKwR7vPl-Eg" alt="Iridium IX Spark Plug" class="w-full h-full object-contain" data-stitch-original-src="df0dd6d3fa150263===../../images/part_spark_plug.jpg">
+              </div>
+              <div class="flex-1 min-w-0 flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-md text-light-secondary">Bikes · Ignition</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface tabular-nums">4.9 ★</span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface">Iridium IX Spark Plug</h3>
+                <div class="flex items-center justify-between gap-2 pt-0.5">
+                  <span class="font-headline text-headline-md text-light-on-surface tabular-nums">$18.50</span>
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-light-surface-container text-light-primary font-label text-label-md border border-light-outline-variant">In Stock</span>
+                </div>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-2.5 border-t border-light-outline-variant">
+              <button type="button" class="m-add-cart py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md inline-flex items-center justify-center gap-1.5">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add_shopping_cart</span>
+                <span>Add to Cart</span>
+              </button>
+              <button type="button" class="py-2 rounded-sm bg-light-secondary text-light-on-secondary font-label text-label-md">Buy Now</button>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article data-mvehicle="Cars" class="m-product-card bg-light-surface border border-light-outline-variant rounded p-3.5 flex flex-col gap-3">
+            <div class="flex items-start gap-3.5">
+              <div class="w-24 h-24 rounded-xs border border-light-outline-variant bg-light-surface p-1.5 shrink-0 flex items-center justify-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCuWgGnuOP69VJ7LiDwvWXzFXd4tYalorlNF-_fxPTu3arjyXxm-GzMPQsM6uex4q65uWVnNdNf9eeVbhUzDlZ4dwFlvxL6hwXf3g0_Ty5ET05qWwiRWByWSSmbkA3anNrDK4L4v65xyxeejTuhYM-1svS9c1lVmHkkDOrzskbreJ000CydonFgX8NTCORbhRS6gJzay5Lq14W2Zs1umXpKx8m-h1CiFxNEQ1p_6Y5K85df4SHc5HdU_1Q" alt="High-Flow Air Filter" class="w-full h-full object-contain" data-stitch-original-src="418b6594a34c0c7c===../../images/part_air_filter.jpg">
+              </div>
+              <div class="flex-1 min-w-0 flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-md text-light-secondary">Cars · Intake</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface tabular-nums">4.8 ★</span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface">High-Flow Air Filter</h3>
+                <div class="flex items-center justify-between gap-2 pt-0.5">
+                  <span class="font-headline text-headline-md text-light-on-surface tabular-nums">$32.00</span>
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-light-surface-container text-light-secondary font-label text-label-md border border-light-outline-variant">4 left</span>
+                </div>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-2.5 border-t border-light-outline-variant">
+              <button type="button" class="m-add-cart py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md inline-flex items-center justify-center gap-1.5">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add_shopping_cart</span>
+                <span>Add to Cart</span>
+              </button>
+              <button type="button" class="py-2 rounded-sm bg-light-secondary text-light-on-secondary font-label text-label-md">Buy Now</button>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article data-mvehicle="Scooters" class="m-product-card bg-light-surface border border-light-outline-variant rounded p-3.5 flex flex-col gap-3">
+            <div class="flex items-start gap-3.5">
+              <div class="w-24 h-24 rounded-xs border border-light-outline-variant bg-light-surface p-1.5 shrink-0 flex items-center justify-center">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxriOSrCzW1yr_E7m1PqZUq8m9h4fz4c6dsBkeUKVnpvA2-_29E42aPetlqVG4n_nkLesbZaGG85OlarUIiHY3uRnLMP4oj-aVQlnhZ8L5cno1HR0HbgMvt2HFEUlkweOKrG8BgOS2Jf4Pr5bndKZOhbfd-GGlmr6asVkPhiB211WrTREgIhwgYl3SZEb-qDKsnGF-FIzpsviSpSl9-ZdnG9K2NDVbeyCTORViMw9EQokbJm-V_EWilldfJQ" alt="Aramid CVT Belt Kit" class="w-full h-full object-contain" data-stitch-original-src="1c23c3de8ce5d236===../../images/part_scooter_belt.jpg">
+              </div>
+              <div class="flex-1 min-w-0 flex flex-col gap-1">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-label text-label-md text-light-secondary">Scooters · Drive</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface tabular-nums">4.9 ★</span>
+                </div>
+                <h3 class="font-title text-title-md text-light-on-surface">Aramid CVT Belt Kit</h3>
+                <div class="flex items-center justify-between gap-2 pt-0.5">
+                  <span class="font-headline text-headline-md text-light-on-surface tabular-nums">$46.00</span>
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-light-surface-container text-light-primary font-label text-label-md border border-light-outline-variant">In Stock</span>
+                </div>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pt-2.5 border-t border-light-outline-variant">
+              <button type="button" class="m-add-cart py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md inline-flex items-center justify-center gap-1.5">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add_shopping_cart</span>
+                <span>Add to Cart</span>
+              </button>
+              <button type="button" class="py-2 rounded-sm bg-light-secondary text-light-on-secondary font-label text-label-md">Buy Now</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Mobile Nearby Shops -->
+      <section id="about" class="px-4 flex flex-col gap-3.5">
+        <h2 class="font-headline text-headline-lg-mobile text-light-on-surface">Nearby Shops</h2>
+        <article class="bg-light-surface border border-light-outline-variant rounded p-4 flex flex-col gap-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="font-title text-title-md text-light-on-surface">Apex Auto &amp; Brake Supply</h3>
+            <span class="font-mono text-mono-sm text-light-secondary tabular-nums shrink-0">1.2 mi</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant">742 Industrial Blvd · Cars &amp; SUVs · 4.9 ★</p>
+          <div class="flex items-center justify-between pt-2 mt-1 border-t border-light-outline-variant">
+            <span class="font-label text-label-md text-light-primary">In-stock pickup</span>
+            <a href="#contact" class="font-label text-label-md text-light-secondary">View Shop →</a>
+          </div>
+        </article>
+        <article class="bg-light-surface border border-light-outline-variant rounded p-4 flex flex-col gap-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="font-title text-title-md text-light-on-surface">MotoWorks Garage &amp; Parts</h3>
+            <span class="font-mono text-mono-sm text-light-secondary tabular-nums shrink-0">1.9 mi</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant">190 Telegraph Ave · Bikes &amp; Scooters · 4.8 ★</p>
+          <div class="flex items-center justify-between pt-2 mt-1 border-t border-light-outline-variant">
+            <span class="font-label text-label-md text-light-primary">Express install</span>
+            <a href="#contact" class="font-label text-label-md text-light-secondary">View Shop →</a>
+          </div>
+        </article>
+        <article class="bg-light-surface border border-light-outline-variant rounded p-4 flex flex-col gap-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="font-title text-title-md text-light-on-surface">Bayshore OEM Depot</h3>
+            <span class="font-mono text-mono-sm text-light-secondary tabular-nums shrink-0">2.6 mi</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant">510 Bayshore Hwy · All Vehicles · 4.9 ★</p>
+          <div class="flex items-center justify-between pt-2 mt-1 border-t border-light-outline-variant">
+            <span class="font-label text-label-md text-light-primary">Same-day courier</span>
+            <a href="#contact" class="font-label text-label-md text-light-secondary">View Shop →</a>
+          </div>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Mobile Footer -->
+    <footer id="contact" class="mt-8 bg-light-primary text-light-on-primary px-4 py-8 flex flex-col gap-5">
+      <div class="flex items-center gap-2">
+        <span class="w-7 h-7 rounded-sm bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">settings</span>
+        </span>
+        <span class="font-headline text-title-lg text-light-on-primary">SPARES OUT</span>
+      </div>
+      <div class="flex flex-col gap-1 text-light-on-primary-container">
+        <span class="font-mono text-mono-sm">support@sparesout.com</span>
+        <span class="font-mono text-mono-sm tabular-nums">+1 (800) 555-0148</span>
+      </div>
+      <div class="flex flex-wrap gap-4 text-light-on-primary-container font-label text-label-md">
+        <a href="#instagram">Instagram</a>
+        <a href="#twitter">X / Twitter</a>
+        <a href="#youtube">YouTube</a>
+        <a href="#linkedin">LinkedIn</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById('menu-toggle');
+      const nav = document.getElementById('mobile-nav');
+      const mCount = document.getElementById('mobile-cart-count');
+      const navSearchBtn = document.getElementById('nav-search-btn');
+      const searchInput = document.getElementById('mobile-search-input');
+      const searchForm = document.getElementById('mobile-search-form');
+      const catBtns = document.querySelectorAll('.m-cat-btn');
+      const productCards = document.querySelectorAll('.m-product-card');
+      const filterStatus = document.getElementById('m-filter-status');
+      let count = 0;
+
+      toggle.addEventListener('click', () => {
+        nav.hidden = !nav.hidden;
+      });
+
+      navSearchBtn.addEventListener('click', () => {
+        searchInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        searchInput.focus();
+      });
+
+      document.querySelectorAll('.m-add-cart').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          count += 1;
+          mCount.textContent = String(count);
+        });
+      });
+
+      catBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const cat = btn.dataset.mcat;
+          productCards.forEach((card) => {
+            card.hidden = cat !== 'all' && card.dataset.mvehicle !== cat;
+          });
+          filterStatus.textContent = cat === 'all' ? 'All vehicles' : cat;
+        });
+      });
+
+      searchForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const q = (searchInput.value || '').trim().toLowerCase();
+        productCards.forEach((card) => {
+          card.hidden = Boolean(q) && !card.textContent.toLowerCase().includes(q);
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

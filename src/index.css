@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-light-primary: #0F1E36;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #1B2E4E;
+  --color-light-on-primary-container: #E2E8F4;
+  --color-light-secondary: #C2410C;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #F97316;
+  --color-light-on-secondary-container: #0F1E36;
+  --color-light-tertiary: #223149;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-background: #F6F8FB;
+  --color-light-on-background: #0F1E36;
+  --color-light-surface: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F6F8FB;
+  --color-light-surface-container: #EEF1F6;
+  --color-light-surface-container-high: #E4E8F0;
+  --color-light-on-surface: #0F1E36;
+  --color-light-surface-variant: #E1E2EA;
+  --color-light-on-surface-variant: #44474D;
+  --color-light-outline: #646973;
+  --color-light-outline-variant: #D4DAE4;
+
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-title: "IBM Plex Sans", sans-serif;
+  --font-body: "IBM Plex Sans", sans-serif;
+  --font-label: "IBM Plex Sans", sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  --spacing-page-margin: 24px;
+
+  --ease-state-change: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
